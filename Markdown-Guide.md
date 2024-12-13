@@ -50,8 +50,6 @@ Bold and italicized text can be combined.
 _**This text is also bold and italic**_
 ```
 
----
-
 ## **Lists**
 
 ### **Unordered Lists**
