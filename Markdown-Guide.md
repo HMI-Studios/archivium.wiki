@@ -99,7 +99,7 @@ To display special Markdown characters (like `*`, `_`, and `#`), use a backslash
 | **Element**       | **Syntax**              | **Example**                           |
 |-------------------|-------------------------|---------------------------------------|
 | Heading           | `# H1` to `###### H6`   | `# Heading 1`                         |
-| Bold              | `**bold**` or `__bold__`| **bold**                              |
+| Bold              | `**bold**`              | **bold**                              |
 | Italic            | `*italic*` or `_italic_`| *italic*                              |
 | Link              | `[text](url)`           | [Example](https://example.com)        |
 | Image             | `![alt](url)`           | ![alt](https://example.com/image.jpg) |
