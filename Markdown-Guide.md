@@ -1,5 +1,3 @@
-# Markdown Guide
-
 If you want to play around with the markdown described in this guide, check out the [Markdown Playground](https://archivium.net/markdown-demo).
 
 Markdown is a lightweight markup language that allows users to create formatted text using a plain-text editor. Archivium uses a slightly modified version of this language:
